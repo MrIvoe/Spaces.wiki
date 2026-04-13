@@ -15,6 +15,12 @@ Plugins contribute behavior through host contracts:
 - menu/tray contributions
 - content provider integrations
 
+Start here for plugin development:
+
+- [Plugin Quickstart](Plugin-Quickstart.md)
+- [Plugin Development Deep Dive](Plugin-Development-Deep-Dive.md)
+- [Debugging and Troubleshooting](Debugging-and-Troubleshooting.md)
+
 Reference docs:
 
 - [../plugin-system.md](../plugin-system.md)
@@ -37,3 +43,19 @@ Reference docs:
 - Validate external package inputs before apply.
 - Use fallback paths for token/theme resolution.
 - Gate risky actions behind explicit user action.
+
+## First Plugin Path (Recommended)
+
+1. Create plugin from template in Spaces-Plugins
+2. Implement manifest and initialize path
+3. Add one command and one settings page
+4. Integrate into host build/startup path
+5. Validate persistence and command routing
+6. Package and document behavior
+
+## Cross-Repo Development Rules
+
+- Host contracts evolve in Spaces first
+- Plugin behavior and packaging live in Spaces-Plugins
+- Token and theme package authoring live in Themes
+- Avoid hardcoding theme literals in plugin UI when semantic tokens are available
